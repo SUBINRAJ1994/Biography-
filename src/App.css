@@ -1,0 +1,19 @@
+nav ul {
+    display: flex;
+    list-style: none;
+    padding-left:500px;
+    gap: 30px;
+    text-align: center;
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+nav ul li a:hover {
+    color: blue;
+}
+nav{
+    background-color: black;
+    padding: 10px;
+}
